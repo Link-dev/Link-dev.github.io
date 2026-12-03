@@ -1,11 +1,12 @@
 # Highlight banner shown on the homepage below the hero.
 # Set `show: false` to hide it.
 show: true
-badge: New dataset
+badge: KDD 2027
 title: UAV3DCrop
 text: >-
-  A large-scale benchmark for 3D reconstruction in repeated multi-angle UAV
-  crop surveys — RGB and depth data across crop types and growth stages.
+  Accepted to the KDD 2027 Datasets and Benchmarks Track. A large-scale
+  benchmark for 3D reconstruction in repeated multi-angle UAV crop surveys —
+  RGB and depth data across crop types and growth stages.
 links:
   - name: Paper
     icon: fas fa-file-lines
