@@ -7,7 +7,7 @@ pub_date:       "2027"
 # semantic_scholar_id:  # add once the paper is indexed by Semantic Scholar
 abstract: >-
   A large-scale benchmark for 3D reconstruction in repeated multi-angle UAV crop surveys, with RGB and depth data across four crops, three seasons, and two benchmark tracks.
-cover:          /assets/images/covers/2027-Zhou-KDD.jpg
+cover:          /assets/images/covers/2027-Zhou-KDD-Fig1.jpg
 authors:
   - Junxiong Zhou*#
   - Xuechen Li*
