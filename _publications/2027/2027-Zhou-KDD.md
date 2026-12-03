@@ -6,7 +6,7 @@ pub:            "KDD Datasets and Benchmarks Track"
 pub_date:       "2027"
 # semantic_scholar_id:  # add once the paper is indexed by Semantic Scholar
 abstract: >-
-  A large-scale benchmark for 3D reconstruction in repeated multi-angle UAV crop surveys, with RGB and depth data across four crops, three seasons, and two benchmark tracks.
+  A large-scale benchmark for 3D reconstruction in repeated multi-angle UAV crop surveys: 88,000+ RGB images across 91 scenes, four crops, and three years, with two benchmark tracks for scene-optimized and zero-shot feed-forward reconstruction.
 cover:          /assets/images/covers/2027-Zhou-KDD-Fig1.jpg
 authors:
   - Junxiong Zhou*#
