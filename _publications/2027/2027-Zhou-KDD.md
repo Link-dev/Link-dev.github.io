@@ -2,7 +2,7 @@
 title:          "UAV3DCrop: Benchmarking 3D Reconstruction in Repeated Multi-Angle UAV Crop Surveys"
 date:           2026-12-02 00:01:00 -0800
 selected:       true
-pub:            "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), Datasets and Benchmarks Track"
+pub:            "KDD Datasets and Benchmarks Track"
 pub_date:       "2027"
 # semantic_scholar_id:  # add once the paper is indexed by Semantic Scholar
 abstract: >-
