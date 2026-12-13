@@ -36,11 +36,11 @@ interests:
 
 # Professional service shown on the homepage
 service:
-  reviewer_since: "2022"
   journals:
     - Nature Food
     - Remote Sensing of Environment
     - Global Change Biology
+    - Water Research
     - ISPRS Journal of Photogrammetry and Remote Sensing
     - International Journal of Applied Earth Observation and Geoinformation
     - Computers and Electronics in Agriculture
